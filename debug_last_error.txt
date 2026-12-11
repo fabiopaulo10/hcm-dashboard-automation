@@ -7,7 +7,7 @@ Traceback (most recent call last):
   File "/home/runner/work/hcm-dashboard-automation/hcm-dashboard-automation/update_hcm_incremental.py", line 192, in run_bq_query
     for row in client.query(sql).result():
                ^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/cloud/bigquery/client.py", line 3728, in query
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/cloud/bigquery/client.py", line 3768, in query
     return _job_helpers.query_jobs_insert(
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/cloud/bigquery/_job_helpers.py", line 206, in query_jobs_insert
@@ -31,7 +31,7 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/cloud/bigquery/job/base.py", line 825, in _begin
     api_response = client._call_api(
                    ^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/cloud/bigquery/client.py", line 998, in _call_api
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/cloud/bigquery/client.py", line 1038, in _call_api
     return call()
            ^^^^^^
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/api_core/retry/retry_unary.py", line 295, in retry_wrapped_func
@@ -69,4 +69,4 @@ Traceback (most recent call last):
     _client._handle_error_response(response_data, retryable_error)
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/oauth2/_client.py", line 76, in _handle_error_response
     raise exceptions.RefreshError(
-google.auth.exceptions.RefreshError: ('access_denied: Account restricted', {'error': 'access_denied', 'error_description': 'Account restricted', 'error_uri': 'https://accounts.google.com/info/servicerestricted?es=ABAdc_jJJD_PVsAzO4RxtuHr0dini1YnjEE85m422cDWGYizb2wtlAp2mN1vtWhPooSSJP6tPggDniPKdZxYT4y9V3OpxGgVOM-P5IAkdUmEjurCarUZIhg'})
+google.auth.exceptions.RefreshError: ('access_denied: Account restricted', {'error': 'access_denied', 'error_description': 'Account restricted', 'error_uri': 'https://accounts.google.com/info/servicerestricted?es=ABAdc_hvVicKQoVJf3P6nLoPENnHiIFU4pXJQy7i45VQJ_eTajZNIYGRk-jzdHYG_4uLI72ys8dGt-S6WcvkXOn1_bp4-131MBXRKiIOpWmRaUNaba5KCXE'})
