@@ -69,4 +69,4 @@ Traceback (most recent call last):
     _client._handle_error_response(response_data, retryable_error)
   File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/google/oauth2/_client.py", line 76, in _handle_error_response
     raise exceptions.RefreshError(
-google.auth.exceptions.RefreshError: ('access_denied: Account restricted', {'error': 'access_denied', 'error_description': 'Account restricted', 'error_uri': 'https://accounts.google.com/info/servicerestricted?es=ABAdc_jF7ZuMf-FHNXvQfV-5WgI44szRKiLHFDTitNNc2OILUAlOJKjquWESPlRShJ3cX6xHo3Rl6LcuVUNTZGmqvH8lNosFwI0jpF1eZSNWuVk6jfev2FE'})
+google.auth.exceptions.RefreshError: ('access_denied: Account restricted', {'error': 'access_denied', 'error_description': 'Account restricted', 'error_uri': 'https://accounts.google.com/info/servicerestricted?es=ABAdc_h9zXSrwvO4HOk338cgj3IOZJ-htuUOHPkii0aC0iWtJp1hGSDN2RCOS1h7LYaEOeQZ2y6WUjgQZT9jy9psytr6zhg28J_r2K6aqASBdTdG3QgYo0k'})
